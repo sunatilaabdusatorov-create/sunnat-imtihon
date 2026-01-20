@@ -1,0 +1,51 @@
+.sarlavha {
+    background-color: aquamarine;
+    text-align: center;
+    border: 5px solid red;
+    border-radius: 30px;
+}
+.imtihon {
+    color: red;
+}
+.h2{
+    color: green;
+}
+
+.h3{
+    background-color: yellow;
+    color: green;
+    text-align: center;
+}
+.sunnat{
+    color: green;
+}
+button{
+   background-color: aqua;
+    width: 450px;
+    font-size: 30px;
+    color: white;
+}
+table{
+    border-collapse: collapse;
+    width: 70%;
+}
+td,th{
+     border: 2px solid white;
+     color: white;
+}
+th{
+    background-color: green;
+}
+.sunnat13{
+    background-color: blue;
+
+}
+td{
+    background-color: red;
+}
+.sunnatnegr{
+    background-color: black;
+}
+.sunnat10{
+    color: white;
+}
